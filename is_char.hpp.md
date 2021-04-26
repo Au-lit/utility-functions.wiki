@@ -11,4 +11,4 @@ bool is_char_v_char16_t = Aulit::is_char_v<char16_t>; // true
 If you have C++20 `Aulit::is_char_v<char8_t>` will return true.
 Also with C++20 a concept `character` is defined :
 ```cpp
-bool is_char_int = Aulit::character<char8_t>;
+bool is_char_char8_t = Aulit::character<char8_t>; // true

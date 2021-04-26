@@ -1,5 +1,5 @@
 ## A set of utility functions for handling endianness.
-There is one missing functionality from this library: inplace variants for all funcs. It will be added soon though. But at least currently all functions: 
+Note: There is one missing functionality from this library: inplace variants for all funcs. It will be added soon though. But at least currently all functions: 
 - are `constexpr`.
 - don’t throw.
 - are in the `Aulit::endian` namespace. (this _might_ not be a positive point...)

@@ -17,4 +17,3 @@ auto randomValue = Aulit::uniform_random_value<theTypeYouWant>(aValue, anOtherVa
 // For example :
 float randomFloat = Aulit::uniform_random_value<float>(1u, 100.0f); // (a mix of unsigned and float)
 ```
-_© Copyright 2021 Ollivier Roberge_

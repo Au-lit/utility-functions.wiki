@@ -3,4 +3,5 @@
 Defines `Aulit::uniform_random_value`.
 #### [is_char.hpp](https://github.com/Au-lit/utility-functions/wiki/is_char.hpp)
 Defines the `Aulit::is_char<T>` type trait, and the character concept (if supported).
-#### endian.hpp
+#### [endian.hpp](https://github.com/Au-lit/utility-functions/wiki/endian.hpp)
+A set of utility functions for handling endianness.

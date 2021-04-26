@@ -24,8 +24,8 @@ constexpr std::uint32_t blend(std::uint32_t color1,
                               std::uint32_t color2,
                               std::uint8_t alpha) noexcept {
     // The colour is RGBA8
-    constexpr const auto rbMask = Aulit::endian::big_to_native(0xff00ff00);
-    constexpr const auto gMask = Aulit::endian::big_to_native(0x00ff0000);
+    constexpr auto rbMask = Aulit::endian::big_to_native(0xff00ff00);
+    constexpr auto gMask = Aulit::endian::big_to_native(0x00ff0000);
     std::uint32_t rb = color1 & rbMask;
     std::uint32_t g = color1 & gMask;
     rb += ((color2 & rbMask) - rb) * alpha >> 8;

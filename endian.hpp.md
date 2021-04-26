@@ -17,6 +17,7 @@ auto networkData = Aulit::endian::native_to_big(nativeData);
 ```
 #### `big_to_native(auto value)`
 Converts `value` from big-endian byte order to native byte order.
+
 Example usage:
 ```cpp
 // From a soon to release library...

@@ -37,3 +37,11 @@ constexpr std::uint32_t blend(std::uint32_t color1,
 ```
 #### `little_to_native(auto value)`
 Converts `value` from little-endian byte order to native byte order.
+
+***
+#### Notes:
+- There is one missing functionality from this library: inplace variants for all funcs. It will be added soon though. 
+- Currently all functions: 
+    - are `constexpr`.
+    - don’t throw.
+    - are in the `Aulit::endian` namespace. (this _might_ not be a positive point...)

@@ -1,11 +1,4 @@
 ## A set of utility functions for handling endianness.
-Note: There is one missing functionality from this library: inplace variants for all funcs. It will be added soon though. But at least currently all functions: 
-- are `constexpr`.
-- don’t throw.
-- are in the `Aulit::endian` namespace. (this _might_ not be a positive point...)
-
-Below is the (actual) documentation.
-***
 #### `swap_endian(auto value)`
 Returns a copy of `value` with endianness swapped. With it you can implement all other functions from here.
 #### `native_to_little(auto value)`

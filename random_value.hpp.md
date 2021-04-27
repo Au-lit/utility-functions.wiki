@@ -33,3 +33,4 @@ is just as much valid valid.
 ***
 #### Notes: 
 - `uniform_random_value()` is not marked as `[[nodiscard]]` (even when available) because it is perfectly fine to discard the value when [reseeding](https://github.com/Au-lit/utility-functions/wiki/random_value.hpp#reseeding).
+- `uniform_random_value()` will not work with `char` or `unsigned char` because `std::uniform_int_distribution` won't too.

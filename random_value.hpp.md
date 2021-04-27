@@ -1,5 +1,4 @@
 ## `Aulit::uniform_random_value()`, a somewhat easy to use function for generating random values.
-Note: `uniform_random_value()` is not marked as `[[nodiscard]]` (even when available) because it is perfectly fine to discard the value when [reseeding](https://github.com/Au-lit/utility-functions/wiki/random_value.hpp#reseeding).
 ### Example usage:
 ```cpp
 int randomInt = Aulit::uniform_random_value(1, 100);
@@ -30,3 +29,7 @@ Here `decltype(seed_used)` is `Aulit::reseed_engine` which is implicitly convert
 unsigned int seed_used = Aulit::uniform_random_value<Aulit::reseed_engine>();
 ```
 is just as much valid valid.
+
+***
+#### Notes: 
+- `uniform_random_value()` is not marked as `[[nodiscard]]` (even when available) because it is perfectly fine to discard the value when [reseeding](https://github.com/Au-lit/utility-functions/wiki/random_value.hpp#reseeding).

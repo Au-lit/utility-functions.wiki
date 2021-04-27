@@ -15,6 +15,15 @@ auto randomValue = Aulit::uniform_random_value<theTypeYouWant>(aValue, anOtherVa
 // For example :
 float randomFloat = Aulit::uniform_random_value<float>(1u, 100.0f); // (a mix of unsigned int and float)
 ```
+If you don't provide one or two of the values it will work:
+```cpp
+// interval : [1.0, 100.0]
+Aulit::uniform_random_value(1.0, 100.0);
+// interval : [1.0, std::numeric_limits<double>::max()]
+Aulit::uniform_random_value(1.0);
+// interval : [static_cast<double>(0), std::numeric_limits<double>::max()]
+Aulit::uniform_random_value<double>();
+```
 ### Reseeding
 You can reseed with the syntax below.
 ```cpp

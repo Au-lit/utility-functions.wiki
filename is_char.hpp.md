@@ -1,4 +1,4 @@
-### This header defines the `is_char<T>` type trait, and the `character` concept (if C++20).
+## The `Aulit::is_char<T>` type trait.
 ```cpp
 bool is_char_char = Aulit::is_char<char>::value; // true
 bool is_char_int = Aulit::is_char<int>::value; // false

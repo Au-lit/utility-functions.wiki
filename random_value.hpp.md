@@ -37,7 +37,7 @@ Here `decltype(seed_used)` is `Aulit::reseed_engine` which is implicitly convert
 ```cpp
 unsigned int seed_used = Aulit::uniform_random_value<Aulit::reseed_engine>();
 ```
-is just as much valid valid.
+is just as much valid valid and (in theory) better.
 
 ***
 #### Notes: 

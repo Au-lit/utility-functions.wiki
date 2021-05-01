@@ -10,7 +10,6 @@ auto networkData = Aulit::endian::native_to_big(nativeData);
 ```
 #### `big_to_native(auto value)`
 Converts `value` from big-endian byte order to native byte order.
-
 Example usage:
 ```cpp
 // From a soon to release library...
@@ -31,9 +30,14 @@ constexpr std::uint32_t blend(std::uint32_t color1,
 #### `little_to_native(auto value)`
 Converts `value` from little-endian byte order to native byte order.
 
+All functions have a variant with the `_inplace` suffix to well, swap in place. They return void.
+```cpp
+// swap the data of value:
+T value{};
+Aulit::endian::native_to_big_inplace(value);
+```
 ***
 #### Notes:
-- There is one missing functionality from this library: inplace variants for all funcs. It will be added soon though. 
 - Currently all functions: 
     - are `constexpr`.
     - don’t throw.
